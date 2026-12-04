@@ -1,0 +1,1 @@
+{"description":"The One-Line Laugh-Off v2: one funny line, read in a breath — a robot vacuum that runs away from home.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"one-line-laugh-off-01-v2","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"2.0.0"}
